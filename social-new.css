@@ -1,0 +1,96 @@
+        @font-face {
+  font-family: Figtree;
+  src: url(https://fonts.google.com/specimen/Inter);
+}
+:root {
+  --green: hsl(75, 94%, 57%);
+  --white: hsl(0, 0%, 100%);
+  --grey-700: hsl(0, 0%, 20%);
+  --grey-800: hsl(0, 0%, 12%);
+  --grey-900: hsl(0, 0%, 8%);
+
+  --ff-main: "Inter";
+  --fs-main: 14px;
+  --fw--400: 400;
+  --fw--600: 600;
+  --fw--700: 700;
+}
+*,
+*::before,*::after{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color:var(--grey-900);
+    text-align: center;
+    color: var(--white);
+    font-weight: var(--fw--400);
+ }
+.social-card{
+    display: grid;
+    place-items: center;
+    min-height: 100dvh;
+}
+.social-content{
+    width: 100%;
+    max-width: 20em;
+    background-color: var(--grey-800);
+    border-radius: 10px;
+    text-align: center;
+    padding: 1.75rem;
+}
+.social-image{
+    width: 30%;
+    border-radius: 50%;
+    max-width: 100%;
+    display: block;
+    margin-inline: auto;
+    color: var(--green);
+    margin-bottom: 10px;
+}
+.social-title{
+    font-weight: var(--fw--700);
+    margin-bottom: 10px;
+}
+.social-description{
+    color: var(--green);
+    font-size: var(--fs-main);
+    margin-bottom: 15px;
+}
+
+.social-subtitle{
+    font-size: var(--fs-main);
+}
+.social-subtitle{
+    font-size: var(--fs-main);
+}
+.social-links{
+    list-style: none;
+    margin-top: 1.5rem;
+}
+.social-links li a{
+    text-decoration: none;
+    color: var(--white);
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: .7rem;
+    border-radius: .3rem;
+    background-color: var(--grey-700);
+    transition: background-color 0.3s ease, color  0.3s ease;
+}
+.social-links * + *{
+    margin-top: .75rem;
+}
+.social-links a:hover{
+    background-color: var(--green);
+    color: var(--grey-900);
+}
+@media(max-width: 130px){
+    .social-title,
+    .social-,
+    .social-links{
+        font-size: 0.7rem;
+    }
+}
